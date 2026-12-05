@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24862057.svg)](https://doi.org/10.5281/zenodo.24862057)
+
 # CaliFuse-Endo
 
 Temperature-calibrated weighted late fusion of **Swin-Tiny**, **ViT-B/16** and **ConvNeXt-Tiny** for eight-class
@@ -68,7 +70,7 @@ Paths can be overridden with environment variables (`KVASIR_DATA_ROOT`, `CALIFUS
 | ViT-B/16 checkpoint | `models/habibsalehinshamun/endoscopy-vitb16` |
 | ConvNeXt-Tiny checkpoint | `models/habibsalehinshamun/endoscopy-convnext-tiny` |
 
-Checkpoints and per-seed logits are also archived on Zenodo: `<Zenodo DOI>`.
+This repository (code and results) is archived on Zenodo: https://doi.org/10.5281/zenodo.24862057
 
 Kvasir-V2, HyperKvasir and GastroVision are third-party datasets; please cite and follow their original licences.
 
@@ -80,15 +82,21 @@ pip install -r requirements.txt
 
 ## Citation
 
+If you use this code, please cite:
+
 ```bibtex
-@article{califuse_endo,
-  title   = {<Final paper title>},
-  author  = {<Authors>},
-  journal = {<Journal>},
-  year    = {<Year>},
-  doi     = {<DOI>}
+@software{califuse_endo_code_2026,
+  author    = {<Author 1> and <Author 2>},
+  title     = {CaliFuse-Endo: code and results},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0},
+  doi       = {10.5281/zenodo.24862057},
+  url       = {https://doi.org/10.5281/zenodo.24862057}
 }
 ```
+
+The accompanying paper is under review; this section will be updated with the paper citation on acceptance.
 
 ## License
 
