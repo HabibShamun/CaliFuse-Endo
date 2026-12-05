@@ -1,0 +1,10 @@
+# Versions used on Kaggle (Tesla T4) for the reported results
+torch==2.11.0
+torchvision
+timm==1.0.30
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
